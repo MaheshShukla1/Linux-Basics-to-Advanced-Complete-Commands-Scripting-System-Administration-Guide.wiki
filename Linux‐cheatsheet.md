@@ -129,9 +129,7 @@ These commands are for logging in to local and remote hosts, and for uploading a
 |`rsync -avz host1:[path1] [path2]`|Synchronize `[path1]` on the remote host `host1` to the local path `[path2]`, preserving symbolic links, attributes, permissions, ownerships, and other settings. It also compresses the data involved during the transfer.|
 
 ## File Permissions
-
 Not all files are equally accessible. To prevent unwanted tampering, some files on your device may be read-only. For more information about file permissions on Linux, refer to our [Linux File Permissions Cheat Sheet](https://www.stationx.net/linux-file-permissions-cheat-sheet/).
-
 ![Linux file type - regular file, d directory, l symbolic link; scope u user, g group, o other, a all; permissions r read, w write, x execute](https://www.stationx.net/wp-content/uploads/2022/12/Linux-file-type-regular-file-d-directory-l-symbolic-link-scope-u-user-g-group-o-other-a-all-permissions-r-read-w-write-x-execute.png "Linux: file type: - regular file, d directory, l symbolic link; scope: u user, g group, o other, a all; permissions: r read, w write, x execute")
 
 |COMMAND|DESCRIPTION|
