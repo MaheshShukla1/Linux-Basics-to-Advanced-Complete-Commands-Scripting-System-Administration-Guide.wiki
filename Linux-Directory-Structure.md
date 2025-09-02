@@ -1,86 +1,120 @@
-# Linux Directory Structure
- 
+# 📁 Linux Directory Structure
+
 **Prerequisite:** Linux File Hierarchy Structure
 
-## Introduction
+---
 
-In Linux and Unix operating systems, everything is considered a file, including directories, regular files, and devices like mouse, keyboard, and printers. This document provides an in-depth overview of the Linux directory structure, including types of files and the hierarchy of directories.
+## 📝 Introduction
+In Linux and Unix OS, everything is considered a **file**, including directories, regular files, and devices like mouse, keyboard, and printers.  
+This guide provides an in-depth overview of the Linux directory structure, including **file types** and **directory hierarchy**.
 
-## Types of Files in Linux
-#### General Files
-* General files, also known as ordinary files, can be of various types, such as images, videos, programs, or simple text files. These files can be in ASCII or Binary format and are the most commonly used files in the Linux system.
+---
 
-#### Directory Files
-* Directory files act as a warehouse for other file types. They organize files and may include subdirectories within them, creating a hierarchical structure for file management.
+## 📂 Types of Files in Linux
 
-#### Device Files
-* Unlike Windows-like operating systems where devices are represented as drive letters, Linux represents devices as files. For example, /dev/sda1, /dev/sda2 represent different partitions of a hard drive.
+<details>
+<summary>🖋 General Files</summary>
+* Ordinary files: images, videos, programs, text files  
+* Can be **ASCII** or **Binary** format  
+* Most commonly used files
+</details>
 
-## Types of Files in Linux
+<details>
+<summary>📁 Directory Files</summary>
+* Act as a warehouse for other files  
+* Can contain subdirectories, creating a hierarchical structure
+</details>
+
+<details>
+<summary>💻 Device Files</summary>
+* Devices are represented as files, e.g., `/dev/sda1`, `/dev/sda2`  
+* Unlike Windows drive letters
+</details>
+
+---
+
+## 📑 File Types Table
 
 | **File Types**   | **Description**                                                                                         |
 |------------------|---------------------------------------------------------------------------------------------------------|
-| General Files    | Also known as ordinary files, they can be images, videos, programs, or simple text files.              |
-| Directory Files  | Act as a warehouse for other file types, organizing files and including subdirectories.                 |
-| Device Files     | Represent devices as files, such as /dev/sda1 for partitions of a hard drive.                           |
+| General Files    | Images, videos, programs, or text files                                                                |
+| Directory Files  | Organize files, may include subdirectories                                                             |
+| Device Files     | Represent hardware devices, e.g., `/dev/sda1`                                                         |
 
-## Linux File System Hierarchy
+---
 
-The Linux file system hierarchy begins with the root directory /. Here are some of the top-level directories and their purposes:
+## 🗂 Linux File System Hierarchy
+
+The root directory `/` is the top of the Linux file system tree.  
 
 | **Directory**    | **Description**                                                |
 |------------------|----------------------------------------------------------------|
-| /bin             | Contains binary or executable programs.                         |
-| /etc             | Stores system configuration files.                              |
-| /home            | Default home directory for users.                               |
-| /opt             | Location for optional or third-party software.                  |
-| /tmp             | Temporary space, usually cleared on system reboot.              |
-| /usr             | Contains user-related programs.                                 |
-| /var             | Holds log files and variable data.                              |
-| **Additional Directories** |
-| /boot            | Boot-related information.                                      |
-| /dev             | Device files location.                                         |
-| /lib             | Kernel modules and shared libraries.                            |
-| /lost+found      | Used for recovered bits of corrupted files.                     |
-| /media           | Subdirectories for removable media devices.                     |
-| /mnt             | Temporary mount directories.                                    |
-| /proc            | Virtual file system containing process information.             |
-| /run             | Stores volatile runtime data.                                   |
-| /sbin            | System binaries for administrators.                             |
-| /srv             | Server-specific files.                                          |
-| /sys             | Virtual file system for device information.                     |
+| /bin             | Binary/executable programs                                     |
+| /etc             | System configuration files                                     |
+| /home            | Default user home directories                                   |
+| /opt             | Optional/third-party software                                  |
+| /tmp             | Temporary space, cleared on reboot                              |
+| /usr             | User-related programs                                           |
+| /var             | Log files, variable data                                        |
 
-## Notable Files in Linux
+<details>
+<summary>🔹 Additional Directories</summary>
 
-| **File/Directory** | **Description**                                                |
-|--------------------|----------------------------------------------------------------|
-| Linux Kernel File  | /boot/vmlinux: The Linux kernel file.                           |
-| Device Files       | /dev/hda: Device file for the first IDE HDD.                    |
-|                    | /dev/hdc: Pseudo-device for garbage output redirection.         |
-| System Config Files| /etc/bashrc: Bash shell system defaults and aliases.            |
-|                    | /etc/crontab: Shell script for scheduled commands.              |
-|                    | /etc/fstab: Disk drive information and mount points.            |
-|                    | /etc/group: Information about security groups.                  |
-|                    | /etc/grub.conf: Grub bootloader configuration.                  |
-|                    | /etc/init.d: Scripts for service startup.                       |
-|                    | /etc/inittab: Initialization process and run levels.            |
-|                    | /etc/passwd: Usernames and passwords.                           |
-|                    | /etc/resolv.conf: DNS configuration.                            |
-| User Files         | /usr/bin: Executable files.                                     |
-|                    | /usr/include: Standard files for C programs.                     |
-|                    | /usr/lib: Object files and libraries.                            |
-| Virtual Files      | /proc/cpuinfo: CPU information.                                  |
-|                    | /proc/filesystems: Information about running processes.          |
-|                    | /proc/ioports: Input and Output addresses used by devices.       |
-|                    | /proc/meminfo: Memory usage information.                         |
-| Other Important Files | Version Information File: /version - Displays Linux version information. |
-|                    | Log Files:                                                     |
-|                    | /var/log/lastlog: User's last login information.                |
-|                    | /var/log/messages: Global system messages.                       |
-|                    | /var/log/wtmp: Login and logout history.                         |
+| Directory        | Description                                                    |
+|-----------------|----------------------------------------------------------------|
+| /boot            | Boot-related files                                              |
+| /dev             | Device files                                                    |
+| /lib             | Kernel modules and shared libraries                             |
+| /lost+found      | Recovered file fragments                                        |
+| /media           | Mount points for removable media                                |
+| /mnt             | Temporary mount directories                                     |
+| /proc            | Virtual file system for process information                     |
+| /run             | Volatile runtime data                                           |
+| /sbin            | System administration binaries                                   |
+| /srv             | Server-specific files                                           |
+| /sys             | Virtual filesystem for device information                       |
 
-## Conclusion
+</details>
 
-Understanding the Linux directory structure is essential for efficient system navigation, file management, and access to system resources. While variations may exist across different Linux distributions, the fundamental organization remains consistent.
+---
+
+## 🔍 Notable Files in Linux
+
+| **File/Directory** | **Description**                                                                 |
+|--------------------|-------------------------------------------------------------------------------|
+| `/boot/vmlinux`    | Linux kernel file                                                             |
+| `/dev/hda`         | Device file for first IDE HDD                                                 |
+| `/dev/hdc`         | Pseudo-device for garbage output                                              |
+| `/etc/bashrc`      | Bash system defaults and aliases                                              |
+| `/etc/crontab`     | Scheduled tasks                                                              |
+| `/etc/fstab`       | Disk mount points                                                            |
+| `/etc/group`       | Security groups                                                              |
+| `/etc/grub.conf`   | Grub bootloader configuration                                                |
+| `/etc/init.d`      | Service startup scripts                                                      |
+| `/etc/inittab`     | Initialization processes and run levels                                      |
+| `/etc/passwd`      | Usernames and account info                                                  |
+| `/etc/resolv.conf` | DNS configuration                                                           |
+| `/usr/bin`         | Executable files                                                            |
+| `/usr/include`     | Standard header files for C programs                                        |
+| `/usr/lib`         | Object files and libraries                                                  |
+| `/proc/cpuinfo`    | CPU information                                                             |
+| `/proc/filesystems`| Active filesystem info                                                      |
+| `/proc/ioports`    | Input/Output addresses                                                      |
+| `/proc/meminfo`    | Memory usage info                                                           |
+| `/version`         | Linux version info                                                          |
+| `/var/log/lastlog` | Last login info                                                             |
+| `/var/log/messages`| Global system messages                                                      |
+| `/var/log/wtmp`    | Login/logout history                                                        |
+
+---
+
+## ✅ Conclusion
+Understanding the **Linux directory structure** is essential for:  
+
+- Efficient **system navigation**  
+- File management  
+- Access to **system resources**
+
+> Note: Variations may exist across Linux distributions, but the core structure is consistent.
 
 For detailed explanations and examples, refer to the [Linux Directory Structure wiki page](https://github.com/MaheshShukla1/Linux-Directory-Structure/wiki/Linux-Directory-Structure).
